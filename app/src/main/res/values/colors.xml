@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="clinic_green">#176B45</color>
+
+    <color name="clinic_green_dark">#105236</color>
+
+    <color name="page_background">#F2F7F3</color>
+
+    <color name="text_dark">#24352B</color>
+
+    <color name="blue">#2465A0</color>
+
+    <color name="orange">#A96A12</color>
+
+    <color name="red">#B83232</color>
+
+</resources>

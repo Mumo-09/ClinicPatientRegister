@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/clinic_green"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AFYA BORA"
+                android:textColor="#FFFFFF"
+                android:textSize="27sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HEALTH CENTRE"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Patient Registration System"
+                android:textColor="#E4F3E9"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <TextView
+            style="@style/SectionHeading"
+            android:text="Patient Details"/>
+
+        <EditText
+            android:id="@+id/edtPatientId"
+            style="@style/FormField"
+            android:hint="Patient ID (e.g. P0001)"
+            android:inputType="textCapCharacters"
+            android:maxLength="5"/>
+
+        <EditText
+            android:id="@+id/edtFullName"
+            style="@style/FormField"
+            android:hint="Full Names"
+            android:inputType="textPersonName|textCapWords"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gender"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/radioGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/radioFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Female"
+                android:textColor="@color/text_dark"/>
+
+            <RadioButton
+                android:id="@+id/radioMale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="25dp"
+                android:text="Male"
+                android:textColor="@color/text_dark"/>
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/edtAge"
+            style="@style/FormField"
+            android:hint="Age (0–120)"
+            android:inputType="number"
+            android:maxLength="3"/>
+
+        <EditText
+            android:id="@+id/edtPhone"
+            style="@style/FormField"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:maxLength="10"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ward"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"/>
+
+        <Spinner
+            android:id="@+id/spinnerWard"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:background="@drawable/spinner_background"/>
+
+        <Switch
+            android:id="@+id/switchAdmitted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Currently Admitted"
+            android:textColor="@color/text_dark"/>
+
+        <TextView
+            style="@style/SectionHeading"
+            android:text="Patient Operations"/>
+
+        <Button
+            android:id="@+id/btnRegister"
+            style="@style/PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="REGISTER PATIENT"/>
+
+        <Button
+            android:id="@+id/btnSearch"
+            style="@style/SecondaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SEARCH PATIENT"/>
+
+        <Button
+            android:id="@+id/btnUpdate"
+            style="@style/WarningButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UPDATE PATIENT"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            style="@style/DangerButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DELETE PATIENT"/>
+
+        <Button
+            android:id="@+id/btnClear"
+            style="@style/SecondaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CLEAR FORM"/>
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="Ready to register patients."
+            android:textColor="@color/clinic_green"
+            android:textStyle="bold"/>
+
+        <TextView
+            style="@style/SectionHeading"
+            android:text="Registered Patients"/>
+
+        <Spinner
+            android:id="@+id/spinnerWardFilter"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:background="@drawable/spinner_background"/>
+
+        <Switch
+            android:id="@+id/switchAdmittedOnly"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Show admitted patients only"
+            android:textColor="@color/text_dark"/>
+
+        <TextView
+            android:id="@+id/txtCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Showing 0 patients"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerPatients"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="120dp"
+            android:nestedScrollingEnabled="false"/>
+
+    </LinearLayout>
+</ScrollView>
